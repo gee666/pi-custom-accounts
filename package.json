@@ -1,0 +1,20 @@
+{
+  "name": "pi-custom-accounts",
+  "version": "0.1.0",
+  "description": "Use several accounts of the same built-in pi provider (Anthropic, OpenAI Codex, ...) side by side.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gee666/pi-custom-accounts.git"
+  },
+  "keywords": ["pi-package", "pi-extension", "provider", "accounts", "oauth"],
+  "files": ["index.ts", "custom-accounts.example.json", "README.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.7.0",
+    "@earendil-works/pi-ai": ">=1.7.0"
+  }
+}

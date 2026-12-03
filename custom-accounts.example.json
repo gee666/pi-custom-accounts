@@ -1,0 +1,14 @@
+{
+  "providers": [
+    { "id": "anthropic-work", "base": "anthropic", "name": "Anthropic Work" },
+    { "id": "anthropic-personal", "base": "anthropic", "name": "Anthropic Personal" },
+    {
+      "id": "openai-team",
+      "base": "openai-codex",
+      "name": "OpenAI Team (Codex Subscription)",
+      "modelOverrides": {
+        "gpt-6-astra*": { "contextWindow": 1050000 }
+      }
+    }
+  ]
+}
