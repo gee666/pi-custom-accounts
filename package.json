@@ -10,6 +10,9 @@
   },
   "keywords": ["pi-package", "pi-extension", "provider", "accounts", "oauth"],
   "files": ["index.ts", "custom-accounts.example.json", "README.md", "LICENSE"],
+  "scripts": {
+    "test:evergreen": "node --test test/*.test.mjs"
+  },
   "pi": {
     "extensions": ["./index.ts"]
   },
